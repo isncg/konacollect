@@ -34814,3 +34814,24 @@
 [2026-12-06 17:30:20] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20mayogii
 [2026-12-06 17:30:21] INFO FlareSolverr: HTTP 500, response 259 bytes
 [2026-12-06 17:30:21] ERROR FlareSolverr returned status 500
+[2026-12-06 23:34:51] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:safe%20girls_frontline ...
+------------------------------------------------------------------------
+[2026-12-06 23:34:51] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-06 23:34:51] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:safe%20girls_frontline
+[2026-12-06 23:34:53] INFO FlareSolverr: HTTP 200, response 217772 bytes
+[2026-12-06 23:34:53] INFO FlareSolverr: solved, status=200.0, body=205918 bytes
+<html><head><meta name="color-scheme" content="light dark"><meta charset="utf-8"></head><body><pre>[{"id":411577,"tags":"00608d anthropomorphism aqua_eyes blonde_hair bow braids building cape car city garter girls_frontline glasses gloves gun shirt short_hair shorts tie umbrella weapon welrod_mkii_(girls_frontline)","created_at":1796559049,"updated_at":1796559049,"creator_id":181250,"approver_id":null,"author":"BattlequeenYume","change":2536412,"source":"https://www.pixiv.net/en/artworks/152903177","score":3,"md5":"95d382fe66ee41c49b09a928f7d4fe8f","file_size":13308331,"file_ext":"jpg","file_u
+[2026-12-06 23:34:53] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:questionable%20girls_frontline ...
+------------------------------------------------------------------------
+[2026-12-06 23:34:53] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-06 23:34:53] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:questionable%20girls_frontline
+[2026-12-06 23:34:54] INFO FlareSolverr: HTTP 200, response 212587 bytes
+[2026-12-06 23:34:54] INFO FlareSolverr: solved, status=200.0, body=200725 bytes
+<html><head><meta name="color-scheme" content="light dark"><meta charset="utf-8"></head><body><pre>[{"id":411340,"tags":"ass bicolored_eyes bikini breasts catgirl cosplay food fruit girls_frontline girls_frontline_2 grand_theft_auto grand_theft_auto_vi gray_hair j_adsen navel peritya_(girls_frontline_2) ponytail pubic_hair swimsuit tail watermark watermelon white","created_at":1795982252,"updated_at":1796231162,"creator_id":181250,"approver_id":null,"author":"BattlequeenYume","change":2535896,"source":"https://www.pixiv.net/en/artworks/152658462","score":29,"md5":"c13d201fc59264bd689346a848108
+[2026-12-06 23:34:54] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20girls_frontline ...
+------------------------------------------------------------------------
+[2026-12-06 23:34:54] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-06 23:34:54] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20girls_frontline
+[2026-12-06 23:34:56] INFO FlareSolverr: HTTP 200, response 206175 bytes
+[2026-12-06 23:34:56] INFO FlareSolverr: solved, status=200.0, body=194317 bytes
+<html><head><meta name="color-scheme" content="light dark"><meta charset="utf-8"></head><body><pre>[{"id":409607,"tags":"animal_ears blonde_hair blush breasts dildo faelynn_(girls_frontline_2) g41_(girls_frontline) girls_frontline girls_frontline_2 long_hair masturbation navel nipples nude pussy pussy_juice red_eyes spread_legs tagme_(artist) uncensored","created_at":1791926655,"updated_at":1792272534,"creator_id":181250,"approver_id":null,"author":"BattlequeenYume","change":2528443,"source":"https://www.pixiv.net/en/artworks/150827871","score":159,"md5":"3c2a5f64c73a74abcc317b35a891731a","fil
