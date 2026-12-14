@@ -35102,3 +35102,24 @@
 [2026-12-13 23:16:52] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20granblue_fantasy
 [2026-12-13 23:16:53] INFO FlareSolverr: HTTP 500, response 259 bytes
 [2026-12-13 23:16:53] ERROR FlareSolverr returned status 500
+[2026-12-14 10:50:11] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:safe%20touhou ...
+------------------------------------------------------------------------
+[2026-12-14 10:50:11] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-14 10:50:11] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:safe%20touhou
+[2026-12-14 10:50:13] INFO FlareSolverr: HTTP 200, response 206669 bytes
+[2026-12-14 10:50:13] INFO FlareSolverr: solved, status=200.0, body=194824 bytes
+<html><head><meta name="color-scheme" content="light dark"><meta charset="utf-8"></head><body><pre>[{"id":411830,"tags":"blue_eyes close gray_hair headband konpaku_youmu shirt short_hair skirt touhou white yunaivt","created_at":1797205809,"updated_at":1797205815,"creator_id":73632,"approver_id":null,"author":"otaku_emmy","change":2537419,"source":"https://www.pixiv.net/artworks/153199096","score":13,"md5":"8eaf6a8b864224bfa6ab1de14823d77b","file_size":1179452,"file_ext":"png","file_url":"https://konachan.com/image/8eaf6a8b864224bfa6ab1de14823d77b/Konachan.com%20-%20411830%20blue_eyes%20close%2
+[2026-12-14 10:50:13] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:questionable%20touhou ...
+------------------------------------------------------------------------
+[2026-12-14 10:50:13] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-14 10:50:13] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:questionable%20touhou
+[2026-12-14 10:50:15] INFO FlareSolverr: HTTP 200, response 205479 bytes
+[2026-12-14 10:50:15] INFO FlareSolverr: solved, status=200.0, body=193626 bytes
+<html><head><meta name="color-scheme" content="light dark"><meta charset="utf-8"></head><body><pre>[{"id":411289,"tags":"ass blonde_hair blush bow bra elbow_gloves erect_nipples gloves heart leo23 long_hair panties purple_eyes thighhighs touhou underwear white yakumo_yukari","created_at":1795870829,"updated_at":1796253557,"creator_id":181250,"approver_id":null,"author":"BattlequeenYume","change":2535335,"source":"https://www.pixiv.net/en/artworks/152597256","score":75,"md5":"667b9024e12781f8c2714baa56f35c1f","file_size":16013551,"file_ext":"png","file_url":"https://konachan.com/image/667b9024e
+[2026-12-14 10:50:15] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20touhou ...
+------------------------------------------------------------------------
+[2026-12-14 10:50:15] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-14 10:50:15] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20touhou
+[2026-12-14 10:50:16] INFO FlareSolverr: HTTP 200, response 204689 bytes
+[2026-12-14 10:50:16] INFO FlareSolverr: solved, status=200.0, body=192840 bytes
+<html><head><meta name="color-scheme" content="light dark"><meta charset="utf-8"></head><body><pre>[{"id":396874,"tags":"anus ass bed blush breasts brown_eyes brown_hair hat himekaidou_hatate kneehighs long_hair nipples nironiro panties panty_pull phone pointed_ears pussy pussy_juice skirt skirt_lift topless touhou twintails uncensored underwear","created_at":1765800607,"updated_at":1766094181,"creator_id":181250,"approver_id":null,"author":"BattlequeenYume","change":2465293,"source":"","score":125,"md5":"e16d28df38d9f5aa608686d7af7954cb","file_size":5205628,"file_ext":"jpg","file_url":"https:
