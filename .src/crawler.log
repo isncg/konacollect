@@ -35165,3 +35165,21 @@
 [2026-12-16 03:39:08] INFO FlareSolverr: HTTP 200, response 211766 bytes
 [2026-12-16 03:39:08] INFO FlareSolverr: solved, status=200.0, body=199914 bytes
 <html><head><meta name="color-scheme" content="light dark"><meta charset="utf-8"></head><body><pre>[{"id":411635,"tags":"anthropomorphism ass azur_lane blush cameltoe classic_(zildjian33) close gray_hair hat long_hair panties pantyhose pussy_juice red_eyes scylla_(azur_lane) shirt skirt torn_clothes underwear upskirt","created_at":1796737728,"updated_at":1797115202,"creator_id":181250,"approver_id":null,"author":"BattlequeenYume","change":2536671,"source":"https://www.pixiv.net/en/artworks/153001162","score":53,"md5":"8180b8f312e5ababee357f69d9e1dbdc","file_size":4016621,"file_ext":"jpg","file
+[2026-12-16 14:51:56] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:safe%20touhou ...
+------------------------------------------------------------------------
+[2026-12-16 14:51:56] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-16 14:51:56] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:safe%20touhou
+[2026-12-16 14:51:57] INFO FlareSolverr: HTTP 500, response 259 bytes
+[2026-12-16 14:51:57] ERROR FlareSolverr returned status 500
+[2026-12-16 14:51:57] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:questionable%20touhou ...
+------------------------------------------------------------------------
+[2026-12-16 14:51:57] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-16 14:51:57] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:questionable%20touhou
+[2026-12-16 14:51:58] INFO FlareSolverr: HTTP 500, response 259 bytes
+[2026-12-16 14:51:58] ERROR FlareSolverr returned status 500
+[2026-12-16 14:51:58] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20touhou ...
+------------------------------------------------------------------------
+[2026-12-16 14:51:58] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-16 14:51:58] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20touhou
+[2026-12-16 14:51:59] INFO FlareSolverr: HTTP 500, response 259 bytes
+[2026-12-16 14:51:59] ERROR FlareSolverr returned status 500
