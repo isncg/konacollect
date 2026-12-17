@@ -35282,3 +35282,24 @@
 [2026-12-17 19:53:38] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20blue_archive
 [2026-12-17 19:53:39] INFO FlareSolverr: HTTP 500, response 259 bytes
 [2026-12-17 19:53:39] ERROR FlareSolverr returned status 500
+[2026-12-17 23:13:24] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:safe%20mahou_shoujo_madoka_magica ...
+------------------------------------------------------------------------
+[2026-12-17 23:13:24] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-17 23:13:24] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:safe%20mahou_shoujo_madoka_magica
+[2026-12-17 23:13:25] INFO FlareSolverr: HTTP 200, response 202970 bytes
+[2026-12-17 23:13:25] INFO FlareSolverr: solved, status=200.0, body=191079 bytes
+<html><head><meta name="color-scheme" content="light dark"><meta charset="utf-8"></head><body><pre>[{"id":411774,"tags":"blush choker dotori_(seulseul) dress kaname_madoka long_hair mahou_shoujo_madoka_magica pink_hair stars thighhighs twintails ultimate_madoka watermark","created_at":1797086016,"updated_at":1797463274,"creator_id":181250,"approver_id":null,"author":"BattlequeenYume","change":2537211,"source":"https://www.pixiv.net/en/artworks/153160386","score":9,"md5":"e18447fa0d915f599347489f7cfc9d09","file_size":5458416,"file_ext":"png","file_url":"https://konachan.com/image/e18447fa0d915f
+[2026-12-17 23:13:25] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:questionable%20mahou_shoujo_madoka_magica ...
+------------------------------------------------------------------------
+[2026-12-17 23:13:25] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-17 23:13:25] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:questionable%20mahou_shoujo_madoka_magica
+[2026-12-17 23:13:27] INFO FlareSolverr: HTTP 200, response 197568 bytes
+[2026-12-17 23:13:27] INFO FlareSolverr: solved, status=200.0, body=185666 bytes
+<html><head><meta name="color-scheme" content="light dark"><meta charset="utf-8"></head><body><pre>[{"id":411512,"tags":"2_ru blush bow brown_eyes brown_hair girl_a_(madoka_magica) group headband long_hair mahou_shoujo_madoka_magica panties panty_pull pantyhose ponytail purple_eyes purple_hair school_uniform shirt signed skirt twintails underwear undressing white yuri","created_at":1796389391,"updated_at":1796648735,"creator_id":181250,"approver_id":null,"author":"BattlequeenYume","change":2536164,"source":"https://www.pixiv.net/en/artworks/152831823","score":26,"md5":"b7d2955a0ce4d0fb146227e5
+[2026-12-17 23:13:27] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20mahou_shoujo_madoka_magica ...
+------------------------------------------------------------------------
+[2026-12-17 23:13:27] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-17 23:13:27] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20mahou_shoujo_madoka_magica
+[2026-12-17 23:13:28] INFO FlareSolverr: HTTP 200, response 196203 bytes
+[2026-12-17 23:13:28] INFO FlareSolverr: solved, status=200.0, body=184322 bytes
+<html><head><meta name="color-scheme" content="light dark"><meta charset="utf-8"></head><body><pre>[{"id":376277,"tags":"abutomato alina_gray anal anus blonde_hair blush bondage boots crossover futanari gloves long_hair magia_record:_mahou_shoujo_madoka_magica_gaiden mahou_shoujo_madoka_magica navel penis sex stockings thighhighs tomoe_mami uncensored wet yellow_eyes","created_at":1713786657,"updated_at":1713865495,"creator_id":282441,"approver_id":null,"author":"lowhdeath","change":2370314,"source":"https://yande.re/post/show/1108936","score":65,"md5":"0c2d06e4f02bf25e92c2e42df81bba00","file_
