@@ -35345,3 +35345,21 @@
 [2026-12-18 08:30:30] INFO FlareSolverr: HTTP 200, response 201109 bytes
 [2026-12-18 08:30:30] INFO FlareSolverr: solved, status=200.0, body=189261 bytes
 <html><head><meta name="color-scheme" content="light dark"><meta charset="utf-8"></head><body><pre>[{"id":385402,"tags":"blush bra breast_hold breasts close cropped hat ke-ta long_hair navel nipples no_bra nopan patchouli_knowledge purple_eyes purple_hair scan skirt_lift touhou uncensored underwear","created_at":1736958604,"updated_at":1737310075,"creator_id":181250,"approver_id":null,"author":"BattlequeenYume","change":2416474,"source":"https://yande.re/post/show/1215528","score":119,"md5":"c91cfd105f325ae28d08a8ce0b035f9c","file_size":20668053,"file_ext":"png","file_url":"https://konachan.co
+[2026-12-18 15:16:07] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:safe%20granblue_fantasy ...
+------------------------------------------------------------------------
+[2026-12-18 15:16:07] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-18 15:16:07] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:safe%20granblue_fantasy
+[2026-12-18 15:16:07] INFO FlareSolverr: HTTP 500, response 259 bytes
+[2026-12-18 15:16:07] ERROR FlareSolverr returned status 500
+[2026-12-18 15:16:07] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:questionable%20granblue_fantasy ...
+------------------------------------------------------------------------
+[2026-12-18 15:16:07] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-18 15:16:07] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:questionable%20granblue_fantasy
+[2026-12-18 15:16:09] INFO FlareSolverr: HTTP 500, response 259 bytes
+[2026-12-18 15:16:09] ERROR FlareSolverr returned status 500
+[2026-12-18 15:16:09] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20granblue_fantasy ...
+------------------------------------------------------------------------
+[2026-12-18 15:16:09] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-18 15:16:09] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20granblue_fantasy
+[2026-12-18 15:16:10] INFO FlareSolverr: HTTP 500, response 259 bytes
+[2026-12-18 15:16:10] ERROR FlareSolverr returned status 500
