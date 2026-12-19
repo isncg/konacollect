@@ -35405,3 +35405,24 @@
 [2026-12-18 23:09:28] INFO FlareSolverr: HTTP 200, response 4639 bytes
 [2026-12-18 23:09:28] INFO FlareSolverr: solved, status=200.0, body=3923 bytes
 <html><head><meta name="color-scheme" content="light dark"><meta charset="utf-8"></head><body><pre>[{"id":308495,"tags":"bed blue_hair blush breasts close ginhaha long_hair navel nipples nude pussy rokudenashi_majutsu_koushi_to_akashic_record sistine_fiber uncensored","created_at":1591712299,"updated_at":1594680691,"creator_id":181250,"approver_id":null,"author":"BattlequeenYume","change":1877079,"source":"","score":282,"md5":"53a9505c681a9e0827ed801a6398ca1d","file_size":7077921,"file_ext":"png","file_url":"https://konachan.com/image/53a9505c681a9e0827ed801a6398ca1d/Konachan.com%20-%20308495%
+[2026-12-19 02:04:27] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:safe%20swordsouls ...
+------------------------------------------------------------------------
+[2026-12-19 02:04:27] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-19 02:04:27] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:safe%20swordsouls
+[2026-12-19 02:04:29] INFO FlareSolverr: HTTP 200, response 206551 bytes
+[2026-12-19 02:04:29] INFO FlareSolverr: solved, status=200.0, body=194635 bytes
+<html><head><meta name="color-scheme" content="light dark"><meta charset="utf-8"></head><body><pre>[{"id":351209,"tags":"alice_(nikke) anis_(nikke) blonde_hair bodysuit brown_hair building city goddess_of_victory:_nikke gray_hair group gun logo long_hair marian_(nikke) purple_eyes rapi_(nikke) red_eyes ruins swordsouls thighhighs torn_clothes twintails weapon","created_at":1672145220,"updated_at":1672145220,"creator_id":181250,"approver_id":null,"author":"BattlequeenYume","change":2205400,"source":"https://www.pixiv.net/en/artworks/103959479","score":44,"md5":"1ae96c81a771a1d451812796e8724ffb"
+[2026-12-19 02:04:29] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:questionable%20swordsouls ...
+------------------------------------------------------------------------
+[2026-12-19 02:04:29] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-19 02:04:29] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:questionable%20swordsouls
+[2026-12-19 02:04:31] INFO FlareSolverr: HTTP 200, response 69263 bytes
+[2026-12-19 02:04:31] INFO FlareSolverr: solved, status=200.0, body=64907 bytes
+<html><head><meta name="color-scheme" content="light dark"><meta charset="utf-8"></head><body><pre>[{"id":351833,"tags":"animal_ears ass blonde_hair braids bunny_ears bunnygirl dorothy_(echocalypse) echocalypse eriri_(echocalypse) foxgirl gray_hair green_eyes group logo long_hair nude onsen panther_(echocalypse) ponytail purple_eyes red_eyes snezhana_(echocalypse) sova_(echocalypse) swordsouls tail towel tree twintails water wet winter","created_at":1673787918,"updated_at":1673787918,"creator_id":181250,"approver_id":null,"author":"BattlequeenYume","change":2214752,"source":"https://www.pixiv.
+[2026-12-19 02:04:31] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20swordsouls ...
+------------------------------------------------------------------------
+[2026-12-19 02:04:31] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-19 02:04:31] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20swordsouls
+[2026-12-19 02:04:32] INFO FlareSolverr: HTTP 200, response 618 bytes
+[2026-12-19 02:04:32] INFO FlareSolverr: solved, status=200.0, body=165 bytes
+<html><head><meta name="color-scheme" content="light dark"><meta charset="utf-8"></head><body><pre>[]</pre><div class="json-formatter-container"></div></body></html>
