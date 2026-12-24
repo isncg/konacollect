@@ -35900,3 +35900,21 @@
 [2026-12-24 01:53:48] INFO FlareSolverr: HTTP 200, response 619 bytes
 [2026-12-24 01:53:48] INFO FlareSolverr: solved, status=200.0, body=165 bytes
 <html><head><meta name="color-scheme" content="light dark"><meta charset="utf-8"></head><body><pre>[]</pre><div class="json-formatter-container"></div></body></html>
+[2026-12-24 08:00:19] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:safe%20nekopara%20game_cg ...
+------------------------------------------------------------------------
+[2026-12-24 08:00:19] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-24 08:00:19] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:safe%20nekopara%20game_cg
+[2026-12-24 08:00:20] INFO FlareSolverr: HTTP 500, response 259 bytes
+[2026-12-24 08:00:20] ERROR FlareSolverr returned status 500
+[2026-12-24 08:00:20] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:questionable%20nekopara%20game_cg ...
+------------------------------------------------------------------------
+[2026-12-24 08:00:20] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-24 08:00:20] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:questionable%20nekopara%20game_cg
+[2026-12-24 08:00:21] INFO FlareSolverr: HTTP 500, response 259 bytes
+[2026-12-24 08:00:21] ERROR FlareSolverr returned status 500
+[2026-12-24 08:00:21] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20nekopara%20game_cg ...
+------------------------------------------------------------------------
+[2026-12-24 08:00:21] INFO FlareSolverr: POST http://localhost:8191/v1
+[2026-12-24 08:00:21] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20nekopara%20game_cg
+[2026-12-24 08:00:22] INFO FlareSolverr: HTTP 500, response 259 bytes
+[2026-12-24 08:00:22] ERROR FlareSolverr returned status 500
