@@ -36608,3 +36608,21 @@
 [2027-01-01 17:43:23] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20ogata_tei
 [2027-01-01 17:43:24] INFO FlareSolverr: HTTP 500, response 259 bytes
 [2027-01-01 17:43:24] ERROR FlareSolverr returned status 500
+[2027-01-01 22:54:47] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:safe%20touhou ...
+------------------------------------------------------------------------
+[2027-01-01 22:54:47] INFO FlareSolverr: POST http://localhost:8191/v1
+[2027-01-01 22:54:47] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:safe%20touhou
+[2027-01-01 22:54:48] INFO FlareSolverr: HTTP 500, response 259 bytes
+[2027-01-01 22:54:48] ERROR FlareSolverr returned status 500
+[2027-01-01 22:54:48] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:questionable%20touhou ...
+------------------------------------------------------------------------
+[2027-01-01 22:54:48] INFO FlareSolverr: POST http://localhost:8191/v1
+[2027-01-01 22:54:48] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:questionable%20touhou
+[2027-01-01 22:54:49] INFO FlareSolverr: HTTP 500, response 259 bytes
+[2027-01-01 22:54:49] ERROR FlareSolverr returned status 500
+[2027-01-01 22:54:49] INFO FlareSolverr: solving challenge for https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20touhou ...
+------------------------------------------------------------------------
+[2027-01-01 22:54:49] INFO FlareSolverr: POST http://localhost:8191/v1
+[2027-01-01 22:54:49] INFO   target: https://www.konachan.com/post.json?limit=100&tags=rating:explicit%20touhou
+[2027-01-01 22:54:50] INFO FlareSolverr: HTTP 500, response 259 bytes
+[2027-01-01 22:54:50] ERROR FlareSolverr returned status 500
